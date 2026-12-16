@@ -1,17 +1,13 @@
 # Halo of War
 
-## Integrantes del Grupo
-- Matías Alejandro Ozores  
-- Francisco Sosa Lanza  
-
 ## Descripción Corta del Juego
 Halo of War es un videojuego de acción y aventura en 2D con vista cenital. Está pensado para ser jugado en modo cooperativo en red o de forma individual. Combina exploración, combate cuerpo a cuerpo y a distancia, misiones principales y secundarias, cinemáticas, logros y personalización de personajes, todo ambientado en un mundo visual estilo pixel art. El juego propone una experiencia dinámica con historia original y múltiples modos de juego.
 
-Video demostrativo del proyecto: https://youtu.be/3H6tPp3iHIA?si=LJklA14ZfT9iPoqz
-
 ## Tecnologías y plataformas objetivo
-- Java 8
-- LibGDX
+- Java 17 (configuración de compilación Gradle).
+- LibGDX 1.13.5.
+- Gradle
+- UDP / Java Networking API.
 - Herramientas adicionales: Tiled (para mapas), recursos de OpenGameArt e IA para diseño
 - Plataformas objetivo: Escritorio (Windows, Linux, macOS)
 - IDE utilizado: Eclipse
@@ -45,8 +41,4 @@ Video demostrativo del proyecto: https://youtu.be/3H6tPp3iHIA?si=LJklA14ZfT9iPoq
        ```
 
 ## Estado Actual del Proyecto
-El proyecto se encuentra en su fase inicial de desarrollo:
-- Estructura del proyecto y configuración de entorno completadas.
-- Configuración del entorno de desarrollo completada (preparado para ser importado en un IDE Eclipse).
-- Motor LibGDX integrado.
-
+El proyecto se encuentra terminado, última actualización: 11 de noviembre de 2025. El proyecto ha sido aprobado para la materia Programación Sobre Redes como trabajo final en la Escuela Técnica N° 35 Eduardo Latzina para la especialidad de Computación.
