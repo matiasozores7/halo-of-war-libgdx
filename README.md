@@ -20,7 +20,7 @@ Halo of War es un videojuego de acci√≥n y aventura en 2D con vista cenital. Est√
 ### Windows y Linux/macOS
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/matiasozores/halo-of-war-libgdx.git
+   git clone https://github.com/matiasozores7/halo-of-war-libgdx.git
    cd halo-of-war-libgdx
    ```
 
